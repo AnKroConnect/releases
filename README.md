@@ -7,7 +7,7 @@
 <br /><br />
 
 [![Сайт](https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-ankro.app-00A8B8?style=for-the-badge)](https://ankro.app)
-[![Android](https://img.shields.io/badge/Android-v1.0.200-00A8B8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AnKroConnect/releases/releases/tag/android-v1.0.200)
+[![Android](https://img.shields.io/badge/Android-v1.0.201-00A8B8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AnKroConnect/releases/releases/tag/android-v1.0.201)
 [![Windows](https://img.shields.io/badge/Windows-v1.0.35-00A8B8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/AnKroConnect/releases/releases/tag/windows-v1.0.35)
 [![Linux](https://img.shields.io/badge/Linux-v0.2.8-00A8B8?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8)
 [![Поддержка](https://img.shields.io/badge/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ankro_support_bot)
@@ -19,7 +19,7 @@
 ## Скачать AnKro Connect
 
 <div align="center">
-  <a href="https://github.com/AnKroConnect/releases/releases/download/android-v1.0.200/AnKroConnect-1.0.200-universal.apk"><img src="assets/btn-android.png" alt="Скачать для Android" width="192" /></a>
+  <a href="https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-universal.apk"><img src="assets/btn-android.png" alt="Скачать для Android" width="192" /></a>
   <a href="https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.35/AnKroConnect-1.0.35-Setup.exe"><img src="assets/btn-windows.png" alt="Скачать для Windows" width="192" /></a>
   <a href="https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8"><img src="assets/btn-linux.png" alt="Скачать для Linux" width="192" /></a>
   <a href="https://testflight.apple.com/join/XqYQQSm1"><img src="assets/btn-apple.png" alt="iPhone и iPad - TestFlight" width="192" /></a>
@@ -29,8 +29,8 @@
 
 | Платформа | Версия | Скачать | Требования и примечание |
 | --- | :---: | --- | --- |
-| **Android** | `1.0.200` | [**Скачать .apk**](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.200/AnKroConnect-1.0.200-universal.apk) | 63.5 МБ · Android 7.0+ (универсальный установщик) |
-| **Android TV** | `1.0.200` | [**Скачать .apk**](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.200/AnKroConnect-1.0.200-universal.apk) | Телевизоры и приставки, подтверждение входа с телефона |
+| **Android** | `1.0.201` | [**Скачать .apk**](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-universal.apk) | 63.6 МБ · Android 7.0+ (универсальный установщик) |
+| **Android TV** | `1.0.201` | [**Скачать .apk**](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-universal.apk) | Телевизоры и приставки, подтверждение входа с телефона |
 | **Windows** | `1.0.35` | [**Скачать .exe**](https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.35/AnKroConnect-1.0.35-Setup.exe) | 99.5 МБ · Windows 10 / 11 (64-bit), без перезагрузки |
 | **Linux** | `0.2.8` | [**DEB / RPM**](https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8) · [инструкция](https://ankro.app/app) | Debian / Ubuntu (`apt`), Fedora / RHEL / openSUSE (`dnf` / `zypper`) |
 | **iPhone / iPad** | *Бета* | [**Открыть в TestFlight**](https://testflight.apple.com/join/XqYQQSm1) | iOS / iPadOS 16+ · официальная бета через Apple TestFlight |
@@ -41,10 +41,10 @@
 
 <br />
 
-**Android (`1.0.200`) - облегчённые сборки по архитектуре:**
-- ARM64 (`arm64-v8a`, 25.7 МБ - современные смартфоны): [AnKroConnect-1.0.200-arm64-v8a.apk](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.200/AnKroConnect-1.0.200-arm64-v8a.apk)
-- ARMv7 (`armeabi-v7a`, 26.2 МБ - старые 32-битные устройства): [AnKroConnect-1.0.200-armeabi-v7a.apk](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.200/AnKroConnect-1.0.200-armeabi-v7a.apk)
-- x86_64 (`x86_64`, 26.7 МБ - планшеты x86 и эмуляторы): [AnKroConnect-1.0.200-x86_64.apk](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.200/AnKroConnect-1.0.200-x86_64.apk)
+**Android (`1.0.201`) - облегчённые сборки по архитектуре:**
+- ARM64 (`arm64-v8a`, 25.7 МБ - современные смартфоны): [AnKroConnect-1.0.201-arm64-v8a.apk](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-arm64-v8a.apk)
+- ARMv7 (`armeabi-v7a`, 26.2 МБ - старые 32-битные устройства): [AnKroConnect-1.0.201-armeabi-v7a.apk](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-armeabi-v7a.apk)
+- x86_64 (`x86_64`, 26.7 МБ - планшеты x86 и эмуляторы): [AnKroConnect-1.0.201-x86_64.apk](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-x86_64.apk)
 
 **Linux (`0.2.8`) - пакеты для ручной установки:**
 - Debian / Ubuntu (`amd64`): [ankro_0.2.8_amd64.deb](https://github.com/AnKroConnect/releases/releases/download/linux-v0.2.8/ankro_0.2.8_amd64.deb) · окно [ankro-gui_0.2.8_amd64.deb](https://github.com/AnKroConnect/releases/releases/download/linux-v0.2.8/ankro-gui_0.2.8_amd64.deb)
@@ -53,7 +53,7 @@
 - Fedora / RHEL / openSUSE (`aarch64`): [ankro-0.2.8-1.aarch64.rpm](https://github.com/AnKroConnect/releases/releases/download/linux-v0.2.8/ankro-0.2.8-1.aarch64.rpm)
 
 **Контрольные суммы (SHA-256):**
-- Android `1.0.200`: [SHA256SUMS.txt](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.200/SHA256SUMS.txt)
+- Android `1.0.201`: [SHA256SUMS.txt](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/SHA256SUMS.txt)
 - Windows `1.0.35`: [SHA256SUMS.txt](https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.35/SHA256SUMS.txt)
 - Linux `0.2.8`: [SHA256SUMS.txt](https://github.com/AnKroConnect/releases/releases/download/linux-v0.2.8/SHA256SUMS.txt)
 
@@ -76,7 +76,7 @@
 <br />
 
 - **Windows (`1.0.35`):** фоновая служба (туннель без запросов UAC), 4 режима работы + запасное ядро Xray, правила по `.exe`-программам и набор «Торренты напрямую», Kill Switch (включая запуск), защита IPv6/WebRTC, синхронизация часового пояса под выбранную страну, раздача по локальной сети (LAN Proxy с паролем), тихий запуск в трей, автообновление с проверкой подписи.
-- **Android и Android TV (`1.0.200`):** выбор приложений, готовые и свои наборы сайтов, виджеты в 3 размерах, смена страны без разрыва, облегчённые APK по архитектуре (~25.7 МБ), подтверждение входа с телефона на Android TV.
+- **Android и Android TV (`1.0.201`):** выбор приложений, свои наборы сайтов и приложений через выбранную страну, виджеты в 3 размерах, смена страны без разрыва, облегчённые APK по архитектуре (~25.7 МБ), подтверждение входа с телефона на Android TV.
 - **Linux (`0.2.8`):** подписанный репозиторий (`apt`, `dnf`, `zypper`) с обновлением вместе с системой, служба `ankrod`, CLI `ankro` и графическое окно `ankro-gui`.
 - **iPhone и iPad (TestFlight):** нативный клиент на iOS/iPadOS 16+, виджет и кнопка в Пункте управления, правила для сайтов, автовыбор профиля по сети, раздача по Wi-Fi и режиму модема.
 
