@@ -22,7 +22,6 @@
   <a href="https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-universal.apk"><img src="assets/btn-android.png" alt="Скачать для Android" width="192" /></a>
   <a href="https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.35/AnKroConnect-1.0.35-Setup.exe"><img src="assets/btn-windows.png" alt="Скачать для Windows" width="192" /></a>
   <a href="https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8"><img src="assets/btn-linux.png" alt="Скачать для Linux" width="192" /></a>
-  <a href="https://testflight.apple.com/join/XqYQQSm1"><img src="assets/btn-apple.png" alt="iPhone и iPad - TestFlight" width="192" /></a>
 </div>
 
 <br />
@@ -33,7 +32,7 @@
 | **Android TV** | `1.0.201` | [**Скачать .apk**](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-universal.apk) | Телевизоры и приставки, подтверждение входа с телефона |
 | **Windows** | `1.0.35` | [**Скачать .exe**](https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.35/AnKroConnect-1.0.35-Setup.exe) | 99.5 МБ · Windows 10 / 11 (64-bit), без перезагрузки |
 | **Linux** | `0.2.8` | [**DEB / RPM**](https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8) · [инструкция](https://ankro.app/app) | Debian / Ubuntu (`apt`), Fedora / RHEL / openSUSE (`dnf` / `zypper`) |
-| **iPhone / iPad** | *Бета* | [**Открыть в TestFlight**](https://testflight.apple.com/join/XqYQQSm1) | iOS / iPadOS 16+ · официальная бета через Apple TestFlight |
+| **iPhone / iPad** | *Скоро* | *В подготовке* | Подключение сейчас доступно через [инструкцию на ankro.app](https://ankro.app/install) |
 | **macOS** | *Скоро* | *В подготовке* | Подключение сейчас доступно через [инструкцию на ankro.app](https://ankro.app/app) |
 
 <details>
@@ -71,14 +70,13 @@
 - **Защита соединения** - Kill Switch, защита от утечек IPv6 и WebRTC, автопереподключение при смене сети и проверка целостности файлов.
 
 <details>
-<summary><b>Подробно по платформам (Windows, Android, Linux, iOS)</b></summary>
+<summary><b>Подробно по платформам (Windows, Android, Linux)</b></summary>
 
 <br />
 
 - **Windows (`1.0.35`):** фоновая служба (туннель без запросов UAC), 4 режима работы + запасное ядро Xray, правила по `.exe`-программам и набор «Торренты напрямую», Kill Switch (включая запуск), защита IPv6/WebRTC, синхронизация часового пояса под выбранную страну, раздача по локальной сети (LAN Proxy с паролем), тихий запуск в трей, автообновление с проверкой подписи.
 - **Android и Android TV (`1.0.201`):** выбор приложений, свои наборы сайтов и приложений через выбранную страну, виджеты в 3 размерах, смена страны без разрыва, облегчённые APK по архитектуре (~25.7 МБ), подтверждение входа с телефона на Android TV.
 - **Linux (`0.2.8`):** подписанный репозиторий (`apt`, `dnf`, `zypper`) с обновлением вместе с системой, служба `ankrod`, CLI `ankro` и графическое окно `ankro-gui`.
-- **iPhone и iPad (TestFlight):** нативный клиент на iOS/iPadOS 16+, виджет и кнопка в Пункте управления, правила для сайтов, автовыбор профиля по сети, раздача по Wi-Fi и режиму модема.
 
 </details>
 
@@ -95,7 +93,6 @@
 - **Android:** при запросе системы разрешите установку из браузера или Telegram. При обновлении поверх прежней версии удалять приложение не нужно - вход и настройки сохранятся.
 - **Windows:** если появится предупреждение Windows Defender SmartScreen, нажмите **«Подробнее» -> «Выполнить в любом случае»**.
 - **Linux:** для автоматических обновлений вместе с системой рекомендуем установку через официальный репозиторий с [ankro.app/app](https://ankro.app/app); для ручной установки доступны готовые `.deb` и `.rpm` в релизе [`linux-v0.2.8`](https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8).
-- **iPhone / iPad:** установите приложение **TestFlight** из App Store, затем откройте [ссылку приглашения](https://testflight.apple.com/join/XqYQQSm1) и вставьте ключ доступа из кабинета [ankro.app](https://ankro.app).
 
 ---
 
