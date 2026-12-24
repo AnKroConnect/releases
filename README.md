@@ -22,6 +22,7 @@
   <a href="https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-universal.apk"><img src="assets/btn-android.png" alt="Скачать для Android" width="192" /></a>
   <a href="https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.36/AnKroConnect-1.0.36-Setup.exe"><img src="assets/btn-windows.png" alt="Скачать для Windows" width="192" /></a>
   <a href="https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8"><img src="assets/btn-linux.png" alt="Скачать для Linux" width="192" /></a>
+  <a href="https://testflight.apple.com/join/abFrcHXe"><img src="assets/btn-apple.png" alt="Установить на iPhone и iPad через TestFlight" width="192" /></a>
 </div>
 
 <br />
@@ -32,7 +33,7 @@
 | **Android TV** | `1.0.201` | [**Скачать .apk**](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.201/AnKroConnect-1.0.201-universal.apk) | Телевизоры и приставки, подтверждение входа с телефона |
 | **Windows** | `1.0.36` | [**Скачать .exe**](https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.36/AnKroConnect-1.0.36-Setup.exe) | 99.5 МБ · Windows 10 / 11 (64-bit), без перезагрузки |
 | **Linux** | `0.2.8` | [**DEB / RPM**](https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8) · [инструкция](https://ankro.app/app) | Debian / Ubuntu (`apt`), Fedora / RHEL / openSUSE (`dnf` / `zypper`) |
-| **iPhone / iPad** | *Скоро* | *В подготовке* | Подключение сейчас доступно через [инструкцию на ankro.app](https://ankro.app/install) |
+| **iPhone / iPad** | `TestFlight` | [**Установить**](https://testflight.apple.com/join/abFrcHXe) | iOS / iPadOS 16+ · сначала установите [TestFlight](https://apps.apple.com/app/testflight/id899247664), затем вернитесь и откройте ссылку «Установить» |
 | **macOS** | *Скоро* | *В подготовке* | Подключение сейчас доступно через [инструкцию на ankro.app](https://ankro.app/app) |
 
 <details>
@@ -90,6 +91,7 @@
 4. **Нажмите кнопку подключения** - готово.
 
 ### Полезно при установке
+- **iPhone / iPad:** установок две. Сначала поставьте [TestFlight](https://apps.apple.com/app/testflight/id899247664) из App Store, затем вернитесь сюда и откройте [ссылку на AnKro Connect](https://testflight.apple.com/join/abFrcHXe).
 - **Android:** при запросе системы разрешите установку из браузера или Telegram. При обновлении поверх прежней версии удалять приложение не нужно - вход и настройки сохранятся.
 - **Windows:** если появится предупреждение Windows Defender SmartScreen, нажмите **«Подробнее» -> «Выполнить в любом случае»**.
 - **Linux:** для автоматических обновлений вместе с системой рекомендуем установку через официальный репозиторий с [ankro.app/app](https://ankro.app/app); для ручной установки доступны готовые `.deb` и `.rpm` в релизе [`linux-v0.2.8`](https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8).
