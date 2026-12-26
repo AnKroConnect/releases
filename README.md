@@ -8,7 +8,7 @@
 
 [![Сайт](https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-ankro.app-00A8B8?style=for-the-badge)](https://ankro.app)
 [![Android](https://img.shields.io/badge/Android-v1.0.202-00A8B8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AnKroConnect/releases/releases/tag/android-v1.0.202)
-[![Windows](https://img.shields.io/badge/Windows-v1.0.36-00A8B8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/AnKroConnect/releases/releases/tag/windows-v1.0.36)
+[![Windows](https://img.shields.io/badge/Windows-v1.0.37-00A8B8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/AnKroConnect/releases/releases/tag/windows-v1.0.37)
 [![Linux](https://img.shields.io/badge/Linux-v0.2.8-00A8B8?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8)
 [![Поддержка](https://img.shields.io/badge/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ankro_support_bot)
 
@@ -20,7 +20,7 @@
 
 <div align="center">
   <a href="https://github.com/AnKroConnect/releases/releases/download/android-v1.0.202/AnKroConnect-1.0.202-universal.apk"><img src="assets/btn-android.png" alt="Скачать для Android" width="192" /></a>
-  <a href="https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.36/AnKroConnect-1.0.36-Setup.exe"><img src="assets/btn-windows.png" alt="Скачать для Windows" width="192" /></a>
+  <a href="https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.37/AnKroConnect-1.0.37-Setup.exe"><img src="assets/btn-windows.png" alt="Скачать для Windows" width="192" /></a>
   <a href="https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8"><img src="assets/btn-linux.png" alt="Скачать для Linux" width="192" /></a>
   <a href="https://testflight.apple.com/join/abFrcHXe"><img src="assets/btn-apple.png" alt="Установить на iPhone и iPad через TestFlight" width="192" /></a>
 </div>
@@ -31,7 +31,7 @@
 | --- | :---: | --- | --- |
 | **Android** | `1.0.202` | [**Скачать .apk**](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.202/AnKroConnect-1.0.202-universal.apk) | 63.6 МБ · Android 7.0+ (универсальный установщик) |
 | **Android TV** | `1.0.202` | [**Скачать .apk**](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.202/AnKroConnect-1.0.202-universal.apk) | Телевизоры и приставки, подтверждение входа с телефона |
-| **Windows** | `1.0.36` | [**Скачать .exe**](https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.36/AnKroConnect-1.0.36-Setup.exe) | 99.5 МБ · Windows 10 / 11 (64-bit), без перезагрузки |
+| **Windows** | `1.0.37` | [**Скачать .exe**](https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.37/AnKroConnect-1.0.37-Setup.exe) | 99.5 МБ · Windows 10 / 11 (64-bit), без перезагрузки |
 | **Linux** | `0.2.8` | [**DEB / RPM**](https://github.com/AnKroConnect/releases/releases/tag/linux-v0.2.8) · [инструкция](https://ankro.app/app) | Debian / Ubuntu (`apt`), Fedora / RHEL / openSUSE (`dnf` / `zypper`) |
 | **iPhone / iPad** | `TestFlight` | [**Установить**](https://testflight.apple.com/join/abFrcHXe) | iOS / iPadOS 16+ · сначала установите [TestFlight](https://apps.apple.com/app/testflight/id899247664), затем вернитесь и откройте ссылку «Установить» |
 | **macOS** | *Скоро* | *В подготовке* | Подключение сейчас доступно через [инструкцию на ankro.app](https://ankro.app/app) |
@@ -54,7 +54,7 @@
 
 **Контрольные суммы (SHA-256):**
 - Android `1.0.202`: [SHA256SUMS.txt](https://github.com/AnKroConnect/releases/releases/download/android-v1.0.202/SHA256SUMS.txt)
-- Windows `1.0.36`: [SHA256SUMS.txt](https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.36/SHA256SUMS.txt)
+- Windows `1.0.37`: [SHA256SUMS.txt](https://github.com/AnKroConnect/releases/releases/download/windows-v1.0.37/SHA256SUMS.txt)
 - Linux `0.2.8`: [SHA256SUMS.txt](https://github.com/AnKroConnect/releases/releases/download/linux-v0.2.8/SHA256SUMS.txt)
 
 </details>
@@ -75,7 +75,7 @@
 
 <br />
 
-- **Windows (`1.0.36`):** фоновая служба (туннель без запросов UAC), 4 режима работы + запасное ядро Xray, правила по `.exe`-программам и набор «Торренты напрямую», Kill Switch (включая запуск), защита IPv6/WebRTC, синхронизация часового пояса под выбранную страну, раздача по локальной сети (LAN Proxy с паролем), тихий запуск в трей, автообновление с проверкой подписи.
+- **Windows (`1.0.37`):** фоновая служба (туннель без запросов UAC), 4 режима работы + запасное ядро Xray, правила по `.exe`-программам и набор «Торренты напрямую», Kill Switch (включая запуск), защита IPv6/WebRTC, синхронизация часового пояса под выбранную страну, раздача по локальной сети (LAN Proxy с паролем), тихий запуск в трей, автообновление с проверкой подписи.
 - **Android и Android TV (`1.0.202`):** выбор приложений, свои наборы сайтов и приложений через выбранную страну, виджеты в 3 размерах, смена страны без разрыва, облегчённые APK по архитектуре (~25.7 МБ), подтверждение входа с телефона на Android TV.
 - **Linux (`0.2.8`):** подписанный репозиторий (`apt`, `dnf`, `zypper`) с обновлением вместе с системой, служба `ankrod`, CLI `ankro` и графическое окно `ankro-gui`.
 
